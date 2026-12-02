@@ -9,7 +9,7 @@ public class Product {
     String category;
     // TODO 2: void printInfo()          prints exactly: P001 Notebook - 59.5 THB (stock: 20)
     void printInfo () {
-        System.out.println("P" + code);
+        System.out.println(code + " " + name + " - " + price + " THB " + "(stock: " + stock + ")");
     }
     // TODO 3: boolean isInStock()       true when stock > 0
     boolean isInStock() {
