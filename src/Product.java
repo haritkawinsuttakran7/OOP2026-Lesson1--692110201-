@@ -43,6 +43,7 @@ public class Product {
     // TODO 7: Product(String code, String name, double price)
     //         stock is 0, category is "General" - call this(...) on the first line
     Product (String code, String name, double price) {
+
         this (code, name, price, 0, "General");
     }
     // TODO 8: Product()
